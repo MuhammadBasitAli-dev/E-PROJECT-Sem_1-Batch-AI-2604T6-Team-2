@@ -1,5 +1,6 @@
 *{padding: 0px; margin: 0px;}
 
+/* body{background: black;} */
 
 
 /*---------------------------------------------HEADER---------------------------------------------------------*/
@@ -129,12 +130,418 @@ main>section:nth-child(1)>.img>.Btn-2:active{
                 0 0 40px #FFFF00, 
                 0 0 80px #FFFF00;
 }
-/*-----------------------------------------Products-Section---------------------------------------------------------*/
-.Products-Section{
-    height: 600px;
+
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
     width: 100%;
-    background: red;
+    height: 300px;
+    background: black;
 }
+.card-1,.card-2,.card-3{
+    border: 1px solid grey;
+    margin-top: 24px;
+    width: 350px;
+    height: 250px;
+    background-color: black;
+}
+
+.card-1,.card-2,.card-3{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+}
+.card-1>P:nth-child(2){
+    color: white;
+    font-size: 40px;
+    font-weight: bolder;
+}
+
+.card-2>P:nth-child(2){
+    color: white;
+    font-size: 40px;
+    font-weight: bolder;
+}
+
+.card-3>P:nth-child(2){
+    color: white;
+    font-size: 40px;
+    font-weight: bolder;
+}
+.card-1>P:nth-child(3),.card-2>P:nth-child(3),.card-3>P:nth-child(3){
+    color: grey;
+    font-weight: lighter;
+}
+
+/*-----------------------------------------Products-Section---------------------------------------------------------*/
+
+.Products-Section{width: 100%; height: 500px; background-color: black;}
+
+.p-s-one{display: flex; flex-direction: column; align-items: center; gap: 10px;}
+    
+.p-s-one>p:nth-child(1){color: #FFFF00; font-size: 60px; font-weight: bolder;}
+    
+.p-s-one>p:nth-child(2){color: grey; font-size: 18px;}
+    
+.p-s-two{gap: 20px; display: flex; justify-content: center; align-items: center;}
+
+.p-s-two>button{
+    padding: 10px 30px;
+    font-size: 16px;
+    border-radius: 5px;
+    color: #FFFF00;
+    background-color: rgb(87, 77, 77);
+    border: none;
+    cursor: pointer;
+    margin-top: 20px;
+}
+.p-s-two>button:hover{
+    background: #FFFF00;
+    color: #111;
+    box-shadow: 0 0 10px #FFFF00, 
+                0 0 25px #FFFF00, 
+                0 0 50px #FFFF00;
+}
+.p-s-two>button:active{
+    transform: scale(0.92);
+    background: #ffffff; 
+    border-color: #ffffff;
+    color: #111;
+    box-shadow: 0 0 20px #ffffff, 
+                0 0 40px #FFFF00, 
+                0 0 80px #FFFF00;
+}
+
+.all-products{
+    width: 100%;
+    height: 900px;
+    background: black;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+/* ----------------------------CARD-1---------------------------------- */
+.price{color: white;}
+.Watches-1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 400px;
+    width: 400px;
+    /* background-color: red; */
+}
+
+.W-img{
+    margin-top: 20px;
+    background-image: url(../IMAGES/watch_1.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 300px;
+    height: 300px;
+}
+
+.product-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.luxury-tag {
+    background-color: black;
+    color: #FFFF00;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 3px 8px;
+    border-radius: 4px;
+}
+.card-data-1>h3{color: #FFFF00;}
+.card-data-1>p{color: grey;}
+/* ----------------------------CARD-2---------------------------------- */
+.Watches-2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 400px;
+    width: 400px;
+    /* background-color: red; */
+}
+
+.W-img-2{
+    margin-top: 20px;
+    background-image: url(../IMAGES/watch_1.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 300px;
+    height: 300px;
+}
+
+.product-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.luxury-tag {
+    background-color: black;
+    color: #FFFF00;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 3px 8px;
+    border-radius: 4px;
+}
+.card-data-2>h3{color: #FFFF00;}
+.card-data-2>p{color: grey;}
+/* ----------------------------CARD-3---------------------------------- */
+.Watches-3{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 400px;
+    width: 400px;
+    /* background-color: red; */
+}
+
+.W-img-3{
+    margin-top: 20px;
+    background-image: url(../IMAGES/watch_1.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 300px;
+    height: 300px;
+}
+
+.product-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.luxury-tag {
+    background-color: black;
+    color: #FFFF00;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 3px 8px;
+    border-radius: 4px;
+}
+.card-data-3>h3{color: #FFFF00;}
+.card-data-3>p{color: grey;}
+/* ----------------------------CARD-4---------------------------------- */
+.Watches-4{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 400px;
+    width: 400px;
+    /* background-color: red; */
+}
+
+.W-img-4{
+    margin-top: 20px;
+    background-image: url(../IMAGES/watch_1.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 300px;
+    height: 300px;
+}
+
+.product-title{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.luxury-tag{
+    background-color: black;
+    color: #FFFF00;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 3px 8px;
+    border-radius: 4px;
+}
+.card-data-4>h3{color: #FFFF00;}
+.card-data-4>p{color: grey;}
+/* ----------------------------CARD-5---------------------------------- */
+.Watches-5{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 400px;
+    width: 400px;
+    /* background-color: red; */
+}
+
+.W-img-5{
+    margin-top: 20px;
+    background-image: url(../IMAGES/watch_1.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 300px;
+    height: 300px;
+}
+
+.product-title{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.luxury-tag{
+    background-color: black;
+    color: #FFFF00;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 3px 8px;
+    border-radius: 4px;
+}
+.card-data-5>h3{color: #FFFF00;}
+.card-data-5>p{color: grey;}
+/* ----------------------------CARD-6---------------------------------- */
+.Watches-6{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 400px;
+    width: 400px;
+    /* background-color: red; */
+}
+
+.W-img-6{
+    margin-top: 20px;
+    background-image: url(../IMAGES/watch_1.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 300px;
+    height: 300px;
+}
+
+.product-title{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.luxury-tag{
+    background-color: black;
+    color: #FFFF00;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 3px 8px;
+    border-radius: 4px;
+}
+.card-data-6>h3{color: #FFFF00;}
+.card-data-6>p{color: grey;}
+
+
+
+.all-products button{
+    padding: 10px 30px;
+    font-size: 16px;
+    border-radius: 5px;
+    color: #FFFF00;
+    background-color: rgb(87, 77, 77);
+    border: none;
+    cursor: pointer;
+    margin-top: 20px;
+}
+.all-products button:hover{
+    background: #FFFF00;
+    color: #111;
+    box-shadow: 0 0 10px #FFFF00, 
+                0 0 25px #FFFF00, 
+                0 0 50px #FFFF00;
+}
+.all-products button:active{
+    transform: scale(0.92);
+    background: #ffffff; 
+    border-color: #ffffff;
+    color: #111;
+    box-shadow: 0 0 20px #ffffff, 
+                0 0 40px #FFFF00, 
+                0 0 80px #FFFF00;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 /*----------------------------------------------MAIN---------------------------------------------------------*/
 
 /*---------------------------------------------FOOTER---------------------------------------------------------*/
