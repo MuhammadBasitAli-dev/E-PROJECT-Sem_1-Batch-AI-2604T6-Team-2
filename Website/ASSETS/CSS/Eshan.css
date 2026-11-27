@@ -1,725 +1,726 @@
 @media (min-width: 1025px) and (max-width: 1366px) {
-  .hed-1 {
-    padding: 0 16px;
-    font-size: 16px;
-    box-sizing: border-box;
-  }
-
-  .header-1 {
-    width: 24%;
-    padding-left: 12px;
-    font-size: 22px;
-    box-sizing: border-box;
-  }
-
-  .header-2 {
-    width: 76%;
-  }
-
-  .header-2 > ul {
-    gap: 10px 14px;
-    flex-wrap: wrap;
-    padding-right: 12px;
-  }
-
-  .header-2 > ul > li {
-    margin-left: 4px;
-  }
-
-  .header-2 > ul > li > a {
-    font-size: 16px;
-    white-space: nowrap;
-  }
-
-  main > section:nth-child(1) > .img {
-    height: 460px;
-    box-sizing: border-box;
-  }
-
-  main > section:nth-child(1) > .img > h1 {
-    font-size: 50px;
-    padding-top: 140px;
-  }
-
-  main > section:nth-child(1) > .img > p {
-    padding: 0 36px;
-  }
-
-  main > section:nth-child(1) > .img > .Btn-1 {
-    margin-left: 10%;
-    margin-top: 38px;
-  }
-
-  main > section:nth-child(1) > .img > .Btn-2 {
-    margin-left: 28%;
-    margin-top: 38px;
-  }
-
-  .cards {
-    height: auto;
-    padding: 20px;
-    gap: 24px;
-    box-sizing: border-box;
-  }
-
-  .card-1,
-  .card-2,
-  .card-3 {
-    width: 31%;
-    height: auto;
-    min-height: 230px;
-    margin-top: 0;
-    padding: 16px;
-    box-sizing: border-box;
-  }
-
-  .Products-Section {
-    width: 100%;
-    height: auto;
-    margin-bottom: 0;
-    padding: 32px 20px 56px;
-    box-sizing: border-box;
-  }
-
-  .p-s-one > p:nth-child(1) {
-    font-size: 46px;
-  }
-
-  .all-products {
-    width: 100%;
-    height: auto;
-    margin-top: 24px;
-    gap: 20px;
-  }
-
-  .Watches-1,
-  .Watches-2,
-  .Watches-3,
-  .Watches-4,
-  .Watches-5,
-  .Watches-6 {
-    width: calc(33.333% - 14px);
-    height: auto;
-    padding: 10px;
-    box-sizing: border-box;
-  }
-
-  .horology-section {
-    display: flex !important;
-    flex-direction: row !important;
-    flex-wrap: nowrap !important;
-    align-items: stretch;
-    width: 100%;
-    min-height: 620px;
-    box-sizing: border-box;
-  }
-
-  .horology-content {
-    flex: 0 0 50%;
-    width: 50%;
-    padding: 44px 36px;
-    box-sizing: border-box;
-  }
-
-  .horology-media {
-    flex: 0 0 50%;
-    width: 50%;
-    height: auto;
-    min-height: 620px;
-    box-sizing: border-box;
-  }
-
-  .horology-media img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-  }
-
-  .gallery-section {
-    margin-left: 0;
-    width: 100%;
-    box-sizing: border-box;
-  }
-
-  .boutique-section,
-  .services-section,
-  .about-section,
-  .contact-section,
-  .site-footer {
-    width: 100%;
-    box-sizing: border-box;
-  }
+.hed-1{
+  padding: 0 16px;
+  font-size: 16px;
+  box-sizing: border-box;
 }
 
-@media (min-width: 768px) and (max-width: 1024px) {
-  html,
-  body,
-  main {
-    width: 100%;
-    max-width: 100%;
-    overflow-x: hidden;
-  }
-
-  .Parent {
-    height: auto;
-  }
-
-  .hed-1 {
-    height: auto;
-    padding: 8px 20px;
-    font-size: 14px;
-    flex-wrap: wrap;
-    justify-content: center;
-    text-align: center;
-    gap: 8px 16px;
-    box-sizing: border-box;
-  }
-
-  .V-C {
-    margin-right: 0;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 6px;
-  }
-
-  .hed-2 {
-    height: auto;
-    padding: 12px 20px;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    box-sizing: border-box;
-  }
-
-  .header-1 {
-    width: 100%;
-    justify-content: center;
-    font-size: 22px;
-  }
-
-  .header-2 {
-    width: 100%;
-  }
-
-  .header-2 > ul {
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 10px 16px;
-  }
-
-  .header-2 > ul > li {
-    margin-left: 0;
-  }
-
-  .header-2 > ul > li > a {
-    font-size: 15px;
-    white-space: nowrap;
-  }
-
-  main > section:nth-child(1) > .img {
-    width: 100%;
-    height: auto;
-    min-height: 400px;
-    padding: 48px 24px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    box-sizing: border-box;
-  }
-
-  main > section:nth-child(1) > .img > h1 {
-    font-size: 40px;
-    padding-top: 0;
-    max-width: 680px;
-  }
-
-  main > section:nth-child(1) > .img > p {
-    font-size: 16px;
-    max-width: 620px;
-    margin-top: 12px;
-  }
-
-  main > section:nth-child(1) > .img > .Btn-1,
-  main > section:nth-child(1) > .img > .Btn-2 {
-    margin-left: 0;
-    margin-top: 24px;
-    padding: 12px 22px;
-    font-size: 16px;
-  }
-
-  main > section:nth-child(1) > .img > .Btn-1 {
-    margin-right: 14px;
-  }
-
-  .cards {
-    width: 100%;
-    height: auto;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 20px;
-    padding: 24px 20px;
-    box-sizing: border-box;
-  }
-
-  .card-1,
-  .card-2,
-  .card-3 {
-    width: calc(50% - 10px);
-    max-width: 360px;
-    height: auto;
-    min-height: 210px;
-    margin-top: 0;
-    padding: 18px 16px;
-    box-sizing: border-box;
-  }
-
-  .card-1 > P:nth-child(2),
-  .card-2 > P:nth-child(2),
-  .card-3 > P:nth-child(2) {
-    font-size: 30px;
-  }
-
-  .Products-Section {
-    width: 100%;
-    height: auto;
-    margin-bottom: 0;
-    padding: 36px 20px 56px;
-    box-sizing: border-box;
-  }
-
-  .p-s-one > p:nth-child(1) {
-    font-size: 38px;
-    text-align: center;
-  }
-
-  .p-s-one > p:nth-child(2) {
-    text-align: center;
-  }
-
-  .p-s-two {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 10px;
-  }
-
-  .all-products {
-    width: 100%;
-    height: auto;
-    margin-top: 24px;
-    gap: 20px;
-    justify-content: center;
-  }
-
-  .Watches-1,
-  .Watches-2,
-  .Watches-3,
-  .Watches-4,
-  .Watches-5,
-  .Watches-6 {
-    width: calc(50% - 10px);
-    max-width: 360px;
-    height: auto;
-    padding: 12px 12px 18px;
-    box-sizing: border-box;
-  }
-
-  .W-img,
-  .W-img-2,
-  .W-img-3,
-  .W-img-4,
-  .W-img-5,
-  .W-img-6 {
-    width: 100%;
-    max-width: 260px;
-    height: 230px;
-    margin-left: auto;
-    margin-right: auto;
-  }
-
-  .horology-section {
-    width: 100%;
-    min-height: auto;
-    flex-direction: column !important;
-    flex-wrap: wrap !important;
-    align-items: center;
-    box-sizing: border-box;
-  }
-
-  .horology-content,
-  .horology-media {
-    flex: 0 0 100%;
-    width: 100%;
-    box-sizing: border-box;
-  }
-
-  .horology-content {
-    align-items: center;
-    text-align: center;
-    padding: 44px 28px;
-  }
-
-  .feature-item {
-    justify-content: flex-start;
-    text-align: left;
-  }
-
-  .horology-media {
-    height: 360px;
-  }
-
-  .gallery-section {
-    margin-left: 0;
-    width: 100%;
-    padding: 48px 20px;
-    box-sizing: border-box;
-  }
-
-  .gallery-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 18px;
-  }
-
-  .boutique-section,
-  .services-section,
-  .about-section,
-  .contact-section,
-  .site-footer {
-    width: 100%;
-    margin-left: auto;
-    margin-right: auto;
-    box-sizing: border-box;
-  }
-
-  .services-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
+.header-1{
+  width: 24%;
+  padding-left: 12px;
+  font-size: 22px;
+  box-sizing: border-box;
 }
 
-@media (max-width: 430px) {
-  html,
-  body,
-  main {
-    width: 100%;
-    max-width: 100%;
-    overflow-x: hidden;
+.header-2{
+  width: 76%;
+}
+
+.header-2>ul{
+  gap: 10px 14px;
+  flex-wrap: wrap;
+  padding-right: 12px;
+}
+
+.header-2>ul>li{
+margin-left: 4px;
+}
+
+.header-2>ul>li>a{
+  font-size: 16px;
+  white-space: nowrap;
+}
+
+main>section:nth-child(1)>.img{
+  height: 460px;
+  box-sizing: border-box;
+}
+
+  main>section:nth-child(1)>.img>h1{
+  font-size: 50px;
+  padding-top: 140px;
+}
+
+main>section:nth-child(1)>.img>p{
+  padding: 0 36px;
+}
+
+main>section:nth-child(1)>.img>.Btn-1{
+  margin-left: 10%;
+  margin-top: 38px;
+}
+
+main>section:nth-child(1)>.img>.Btn-2{
+  margin-left: 28%;
+  margin-top: 38px;
+}
+
+.cards{
+  height: auto;
+  padding: 20px;
+  gap: 24px;
+  box-sizing: border-box;
+}
+
+.card-1,
+.card-2,
+.card-3{
+  width: 31%;
+  height: auto;
+  min-height: 230px;
+  margin-top: 0;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+.Products-Section{
+  width: 100%;
+  height: auto;
+  margin-bottom: 0;
+  padding: 32px 20px 56px;
+  box-sizing: border-box;
+}
+
+.p-s-one>p:nth-child(1){
+  font-size: 46px;
+}
+
+.all-products {
+  width: 100%;
+  height: auto;
+  margin-top: 24px;
+  gap: 20px;
+}
+
+.Watches-1,
+.Watches-2,
+.Watches-3,
+.Watches-4,
+.Watches-5,
+.Watches-6{
+  width: calc(33.333% - 14px);
+  height: auto;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.horology-section{
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  align-items: stretch;
+  width: 100%;
+  min-height: 620px;
+  box-sizing: border-box;
+}
+
+.horology-content{
+  flex: 0 0 50%;
+  width: 50%;
+  padding: 44px 36px;
+  box-sizing: border-box;
+}
+
+.horology-media{
+  flex: 0 0 50%;
+  width: 50%;
+  height: auto;
+  min-height: 620px;
+  box-sizing: border-box;
+}
+
+.horology-media img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.gallery-section{
+  margin-left: 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.boutique-section,
+.services-section,
+.about-section,
+.contact-section,
+.site-footer {
+  width: 100%;
+  box-sizing: border-box;
+}
+}
+
+@media (min-width: 768px) and (max-width: 1024px){
+html,
+body,
+main{
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.Parent{
+  height: auto;
+}
+
+.hed-1{
+  height: auto;
+  padding: 8px 20px;
+  font-size: 14px;
+  flex-wrap: wrap;
+  justify-content: center;
+  text-align: center;
+  gap: 8px 16px;
+  box-sizing: border-box;
+}
+
+.V-C{
+  margin-right: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.hed-2{
+  height: auto;
+  padding: 12px 20px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  box-sizing: border-box;
+}
+
+.header-1{
+  width: 100%;
+  justify-content: center;
+  font-size: 22px;
+}
+
+.header-2{
+  width: 100%;
+}
+
+.header-2>ul{
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+}
+
+.header-2>ul>li{
+  margin-left: 0;
+}
+
+.header-2>ul>li>a{
+  font-size: 15px;
+  white-space: nowrap;
+}
+
+main>section:nth-child(1)>.img{
+  width: 100%;
+  height: auto;
+  min-height: 400px;
+  padding: 48px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+main>section:nth-child(1)>.img>h1{
+  font-size: 40px;
+  padding-top: 0;
+  max-width: 680px;
+}
+
+main>section:nth-child(1)>.img>p{
+  font-size: 16px;
+  max-width: 620px;
+  margin-top: 12px;
+}
+
+main>section:nth-child(1)>.img>.Btn-1,
+main>section:nth-child(1)>.img>.Btn-2{
+  margin-left: 0;
+  margin-top: 24px;
+  padding: 12px 22px;
+  font-size: 16px;
+}
+
+main>section:nth-child(1)>.img>.Btn-1{
+  margin-right: 14px;
+}
+
+  .cards{
+  width: 100%;
+  height: auto;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 24px 20px;
+  box-sizing: border-box;
+}
+
+.card-1,
+.card-2,
+.card-3{
+  width: calc(50% - 10px);
+  max-width: 360px;
+  height: auto;
+  min-height: 210px;
+  margin-top: 0;
+  padding: 18px 16px;
+  box-sizing: border-box;
+}
+
+.card-1>P:nth-child(2),
+.card-2>P:nth-child(2),
+.card-3>P:nth-child(2){
+  font-size: 30px;
+}
+
+.Products-Section{
+  width: 100%;
+  height: auto;
+  margin-bottom: 0;
+  padding: 36px 20px 56px;
+  box-sizing: border-box;
+}
+
+.p-s-one>p:nth-child(1){
+  font-size: 38px;
+  text-align: center;
+}
+
+.p-s-one>p:nth-child(2){
+  text-align: center;
+}
+
+.p-s-two{
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.all-products{
+  width: 100%;
+  height: auto;
+  margin-top: 24px;
+  gap: 20px;
+  justify-content: center;
+}
+
+.Watches-1,
+.Watches-2,
+.Watches-3,
+.Watches-4,
+.Watches-5,
+.Watches-6{
+  width: calc(50% - 10px);
+  max-width: 360px;
+  height: auto;
+  padding: 12px 12px 18px;
+  box-sizing: border-box;
+}
+
+.W-img,
+.W-img-2,
+.W-img-3,
+.W-img-4,
+.W-img-5,
+.W-img-6{
+  width: 100%;
+  max-width: 260px;
+  height: 230px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.horology-section{
+  width: 100%;
+  min-height: auto;
+  flex-direction: column !important;
+  flex-wrap: wrap !important;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.horology-content,
+.horology-media{
+  flex: 0 0 100%;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.horology-content{
+  align-items: center;
+  text-align: center;
+  padding: 44px 28px;
+}
+
+.feature-item{
+  justify-content: flex-start;
+  text-align: left;
+}
+
+.horology-media{
+  height: 360px;
+}
+
+.gallery-section{
+  margin-left: 0;
+  width: 100%;
+  padding: 48px 20px;
+  box-sizing: border-box;
+}
+
+.gallery-grid{
+  grid-template-columns:repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.boutique-section,
+.services-section,
+.about-section,
+.contact-section,
+.site-footer{
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  box-sizing: border-box;
+}
+
+.services-grid{
+  grid-template-columns:repeat(2, minmax(0, 1fr));
+}
+}
+
+@media (max-width: 430px){
+html,
+body,
+main{
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.Parent{
+  height: auto;
+}
+
+.hed-1{
+  height: auto;
+  padding: 8px 14px;
+  font-size: 12px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 6px;
+  box-sizing: border-box;
+}
+
+.hed-1>p{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.V-C{
+  margin-right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.hed-2{
+  height: auto;
+  padding: 12px 14px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  box-sizing: border-box;
+}
+
+.header-1{
+  width: 100%;
+  justify-content: center;
+  text-align: center;
+  font-size: 20px;
+}
+
+.header-2{
+  width: 100%;
+}
+
+.header-2>ul{
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+}
+
+.header-2>ul>li{
+  margin-left: 0;
+}
+
+.header-2>ul>li>a{
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+main>section:nth-child(1)>.img{
+  width: 100%;
+  height: auto;
+  min-height: 360px;
+  padding: 36px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+main>section:nth-child(1)>.img>h1{
+  font-size: 28px;
+  padding-top: 0;
+  max-width: 350px;
+}
+
+main>section:nth-child(1)>.img>p{
+  font-size: 14px;
+  max-width: 340px;
+  margin-top: 10px;
+}
+
+main>section:nth-child(1)>.img>.Btn-1,
+main>section:nth-child(1)>.img>.Btn-2{
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 16px;
+  padding: 10px 18px;
+  font-size: 14px;
+  width: 100%;
+  max-width: 250px;
+  display: block;
+}
+
+.cards{
+  width: 100%;
+  height: auto;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 20px 14px;
+  box-sizing: border-box;
+}
+
+.card-1,
+.card-2,
+.card-3{
+  width: 100%;
+  max-width: 358px;
+  height: auto;
+  min-height: 185px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 0;
+  padding: 18px 14px;
+  box-sizing: border-box;
+}
+
+.card-1>P:nth-child(2),
+.card-2>P:nth-child(2),
+.card-3>P:nth-child(2){
+  font-size: 26px;
+}
+
+.Products-Section{
+  width: 100%;
+  height: auto;
+  margin-bottom: 0;
+  padding: 28px 14px 44px;
+  box-sizing: border-box;
+}
+
+.p-s-one>p:nth-child(1){
+  font-size: 28px;
+  text-align: center;
+}
+
+.p-s-one>p:nth-child(2){
+  font-size: 14px;
+  text-align: center;
+  max-width: 340px;
+}
+
+.p-s-two{
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.p-s-two>button{
+  padding: 8px 14px;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+.all-products{
+  width: 100%;
+  height: auto;
+  margin-top: 20px;
+  gap: 18px;
+  flex-direction: column;
+  align-items: center;
+}
+
+.Watches-1,
+.Watches-2,
+.Watches-3,
+.Watches-4,
+.Watches-5,
+.Watches-6{
+  width: 100%;
+  max-width: 358px;
+  height: auto;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 10px 10px 16px;
+  box-sizing: border-box;
+}
+
+.W-img,
+.W-img-2,
+.W-img-3,
+.W-img-4,
+.W-img-5,
+.W-img-6{
+  width: 100%;
+  max-width: 280px;
+  height: 210px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.horology-section{
+  width: 100%;
+  min-height: auto;
+  flex-direction: column !important;
+  flex-wrap: wrap !important;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.horology-content,
+.horology-media{
+  flex: 0 0 100%;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.horology-content{
+  align-items: center;
+  text-align: center;
+  padding: 36px 16px;
+}
+
+.feature-list{
+  align-items: center;
+  width: 100%;
+}
+
+.feature-item{
+  width: 100%;
+  max-width: 350px;
+  text-align: left;
+}
+
+.horology-media{
+  height: 240px;
+}
+
+.price-list-section{
+  width: 100%;
+  padding: 40px 14px;
+  align-items: center;
+  box-sizing: border-box;
   }
 
-  .Parent {
-    height: auto;
-  }
+ 
+.gallery-section{
+  margin-left: 0;
+  width: 100%;
+  padding: 40px 14px;
+  box-sizing: border-box;
+}
 
-  .hed-1 {
-    height: auto;
-    padding: 8px 14px;
-    font-size: 12px;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    gap: 6px;
-    box-sizing: border-box;
-  }
+.gallery-grid{
+  grid-template-columns:minmax(0, 1fr);
+  gap: 14px;
+}
 
-  .hed-1 > p {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 4px;
-  }
+.boutique-section,
+.services-section,
+.about-section,
+.contact-section,
+.site-footer{
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  box-sizing: border-box;
+}
 
-  .V-C {
-    margin-right: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 4px;
-  }
+.boutique-section,
+.services-section,
+.about-section,
+.contact-section{
+  padding: 36px 14px;
+  align-items: center;
+}
 
-  .hed-2 {
-    height: auto;
-    padding: 12px 14px;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    box-sizing: border-box;
-  }
+.boutique-card,
+.service-card,
+.contact-box,
+.contact-card{
+  width: 100%;
+  max-width: 358px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 22px 14px;
+  box-sizing: border-box;
+}
 
-  .header-1 {
-    width: 100%;
-    justify-content: center;
-    text-align: center;
-    font-size: 20px;
-  }
+.services-grid{
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+}
 
-  .header-2 {
-    width: 100%;
-  }
+.form-control{
+  width: 100%;
+  box-sizing: border-box;
+}
 
-  .header-2 > ul {
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 8px 14px;
-  }
+.site-footer{
+  padding: 16px 14px;
+}
 
-  .header-2 > ul > li {
-    margin-left: 0;
-  }
-
-  .header-2 > ul > li > a {
-    font-size: 14px;
-    white-space: nowrap;
-  }
-
-  main > section:nth-child(1) > .img {
-    width: 100%;
-    height: auto;
-    min-height: 360px;
-    padding: 36px 16px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    box-sizing: border-box;
-  }
-
-  main > section:nth-child(1) > .img > h1 {
-    font-size: 28px;
-    padding-top: 0;
-    max-width: 350px;
-  }
-
-  main > section:nth-child(1) > .img > p {
-    font-size: 14px;
-    max-width: 340px;
-    margin-top: 10px;
-  }
-
-  main > section:nth-child(1) > .img > .Btn-1,
-  main > section:nth-child(1) > .img > .Btn-2 {
-    margin-left: auto;
-    margin-right: auto;
-    margin-top: 16px;
-    padding: 10px 18px;
-    font-size: 14px;
-    width: 100%;
-    max-width: 250px;
-    display: block;
-  }
-
-  .cards {
-    width: 100%;
-    height: auto;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 16px;
-    padding: 20px 14px;
-    box-sizing: border-box;
-  }
-
-  .card-1,
-  .card-2,
-  .card-3 {
-    width: 100%;
-    max-width: 358px;
-    height: auto;
-    min-height: 185px;
-    margin-left: auto;
-    margin-right: auto;
-    margin-top: 0;
-    padding: 18px 14px;
-    box-sizing: border-box;
-  }
-
-  .card-1 > P:nth-child(2),
-  .card-2 > P:nth-child(2),
-  .card-3 > P:nth-child(2) {
-    font-size: 26px;
-  }
-
-  .Products-Section {
-    width: 100%;
-    height: auto;
-    margin-bottom: 0;
-    padding: 28px 14px 44px;
-    box-sizing: border-box;
-  }
-
-  .p-s-one > p:nth-child(1) {
-    font-size: 28px;
-    text-align: center;
-  }
-
-  .p-s-one > p:nth-child(2) {
-    font-size: 14px;
-    text-align: center;
-    max-width: 340px;
-  }
-
-  .p-s-two {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 8px;
-  }
-
-  .p-s-two > button {
-    padding: 8px 14px;
-    font-size: 13px;
-    margin-top: 10px;
-  }
-
-  .all-products {
-    width: 100%;
-    height: auto;
-    margin-top: 20px;
-    gap: 18px;
-    flex-direction: column;
-    align-items: center;
-  }
-
-  .Watches-1,
-  .Watches-2,
-  .Watches-3,
-  .Watches-4,
-  .Watches-5,
-  .Watches-6 {
-    width: 100%;
-    max-width: 358px;
-    height: auto;
-    margin-left: auto;
-    margin-right: auto;
-    padding: 10px 10px 16px;
-    box-sizing: border-box;
-  }
-
-  .W-img,
-  .W-img-2,
-  .W-img-3,
-  .W-img-4,
-  .W-img-5,
-  .W-img-6 {
-    width: 100%;
-    max-width: 280px;
-    height: 210px;
-    margin-left: auto;
-    margin-right: auto;
-  }
-
-  .horology-section {
-    width: 100%;
-    min-height: auto;
-    flex-direction: column !important;
-    flex-wrap: wrap !important;
-    align-items: center;
-    box-sizing: border-box;
-  }
-
-  .horology-content,
-  .horology-media {
-    flex: 0 0 100%;
-    width: 100%;
-    box-sizing: border-box;
-  }
-
-  .horology-content {
-    align-items: center;
-    text-align: center;
-    padding: 36px 16px;
-  }
-
-  .feature-list {
-    align-items: center;
-    width: 100%;
-  }
-
-  .feature-item {
-    width: 100%;
-    max-width: 350px;
-    text-align: left;
-  }
-
-  .horology-media {
-    height: 240px;
-  }
-
-  .price-list-section {
-    width: 100%;
-    padding: 40px 14px;
-    align-items: center;
-    box-sizing: border-box;
-  }
-
-  .gallery-section {
-    margin-left: 0;
-    width: 100%;
-    padding: 40px 14px;
-    box-sizing: border-box;
-  }
-
-  .gallery-grid {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 14px;
-  }
-
-  .boutique-section,
-  .services-section,
-  .about-section,
-  .contact-section,
-  .site-footer {
-    width: 100%;
-    margin-left: auto;
-    margin-right: auto;
-    box-sizing: border-box;
-  }
-
-  .boutique-section,
-  .services-section,
-  .about-section,
-  .contact-section {
-    padding: 36px 14px;
-    align-items: center;
-  }
-
-  .boutique-card,
-  .service-card,
-  .contact-box,
-  .contact-card {
-    width: 100%;
-    max-width: 358px;
-    margin-left: auto;
-    margin-right: auto;
-    padding: 22px 14px;
-    box-sizing: border-box;
-  }
-
-  .services-grid {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 14px;
-  }
-
-  .form-control {
-    width: 100%;
-    box-sizing: border-box;
-  }
-
-  .site-footer {
-    padding: 16px 14px;
-  }
-
-  .footer-container {
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-  }
+.footer-container{
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
 }
